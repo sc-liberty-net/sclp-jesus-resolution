@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposed Resolution: Jesus of Nazareth as the Exemplar of the Philosophy We Call Libertarian</title>
+<meta name="claude:search" content="A proposed resolution recognizing Jesus of Nazareth as the exemplar of libertarian philosophy, set in a cream and navy card layout. Hover or tap any underlined phrase to open a side panel with the Bible passages behind it, a plain-English summary, and King James text. An annotated scripture-reference reader.">
+<meta name="description" content="A proposed resolution, with the scripture behind each phrase: hover or tap any underlined passage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+<style>
+/* ---- the graphic's own styles, unchanged ---- */
+
+  :root {
+    --navy: #13213C;
+    --panel: #1C2D4D;
+    --gold: #E2B13C;
+    --bronze: #8A5E0E;
+    --cream: #F5F1E8;
+    --paper: #FBF9F4;
+    --line: #DDD5C3;
+    --mist: #C5CFDF;
+    --ink-muted: #4A5161;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--cream); }
+  body {
+    width: 1080px; padding: 56px 48px 88px;
+    font-family: "Libre Baskerville", Georgia, serif; color: var(--navy);
+    position: relative;
+  }
+  body::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .05;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.07 0 0 0 0 0.13 0 0 0 0 0.24 0 0 0 1 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>");
+  }
+  .shell { padding: 6px; border-radius: 28px; background: rgba(19,33,60,.035); box-shadow: inset 0 0 0 1px rgba(19,33,60,.06); position: relative; }
+  .shell.dark { background: rgba(19,33,60,.14); box-shadow: inset 0 0 0 1px rgba(19,33,60,.2); }
+  .card {
+    border-radius: 22px; background: var(--paper); padding: 56px 46px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.85), 0 1px 2px rgba(19,33,60,.04), 0 28px 56px -36px rgba(19,33,60,.28);
+  }
+  .hero {
+    border-radius: 22px; padding: 40px 48px 28px; text-align: center; color: var(--cream);
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(226,177,60,.16), transparent 46%),
+      radial-gradient(90% 120% at 0% 100%, rgba(28,45,77,.9), transparent 60%),
+      var(--navy);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 40px 80px -40px rgba(19,33,60,.55);
+  }
+  h1 {
+    font-weight: 400; letter-spacing: -.01em; font-size: 52px; line-height: 1.58;
+    text-wrap: balance;
+  }
+  .rule { width: 220px; height: 2px; background: var(--gold); margin: 14px auto 0; }
+
+  .gap { height: 28px; }
+  p { font-size: 35.5px; line-height: 1.55; letter-spacing: -0.008em; text-align: justify; hyphens: manual; } /* matches the slides */
+  p + p { margin-top: 20px; padding-top: 20px; box-shadow: inset 0 1px 0 var(--line); }
+  .kw {
+    font-family: "Public Sans", Arial, sans-serif; font-weight: 700; font-size: 1.02em;
+    letter-spacing: .08em; text-transform: uppercase; color: var(--bronze);
+    margin-right: .3em;
+  }
+  em { font-style: italic; }
+  .red { color: #A3452F; }
+
+  .turn {
+    border-radius: 22px; background: var(--navy); padding: 34px 0;
+    display: flex; align-items: center; justify-content: center; gap: 28px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.08), 0 28px 56px -36px rgba(19,33,60,.45);
+  }
+  .turn .ln { width: 150px; height: 2px; background: rgba(226,177,60,.55); }
+  .turn span { font-style: italic; font-size: 40px; color: var(--gold); letter-spacing: .02em; }
+
+  .resolved .kw { color: var(--navy); }
+  .resolved .kw b { color: var(--bronze); font-weight: 700; font-family: "Libre Baskerville", Georgia, serif; letter-spacing: 0; font-size: 1.05em; margin-right: .3em; }
+
+  footer { display: flex; flex-direction: column; align-items: center; margin-top: 88px; }
+  footer .orn { display: flex; align-items: flex-end; gap: 30px; }
+  footer .orn i { width: 120px; height: 1px; background: var(--line); align-self: center; }
+  footer svg.side { width: 30px; height: 42px; }
+  footer svg.mid { width: 44px; height: 60px; }
+  .br { font-style: italic; font-size: .875em; letter-spacing: .01em; color: rgba(245,241,232,.82); } /* title bridge words */
+  .jn { white-space: nowrap; color: #E2B13C; } /* gold name with flanking lines */
+  .jn::before, .jn::after { content: ""; display: inline-block; vertical-align: middle; width: 110px; height: 1.5px; margin: 0 26px; background: rgba(226,177,60,.85); }
+
+
+/* ---- web page: fluid sizes in place of the graphic's fixed 1080px canvas ---- */
+html { -webkit-text-size-adjust: 100%; }
+body {
+  width: auto; max-width: 1080px; margin: 0 auto;
+  padding: clamp(14px, 4vw, 56px) clamp(10px, 3.5vw, 48px) 56px;
+}
+.shell { border-radius: clamp(16px, 2.6vw, 28px); padding: clamp(4px, .6vw, 6px); }
+.card, .hero, .turn { border-radius: clamp(12px, 2vw, 22px); }
+.hero { padding: clamp(22px, 3.7vw, 40px) clamp(14px, 4.4vw, 48px) clamp(18px, 2.6vw, 28px); }
+h1 { font-size: clamp(25px, 4.8vw, 52px); line-height: 1.45; }
+.jn::before, .jn::after { width: clamp(18px, 10vw, 110px); margin: 0 clamp(8px, 2.4vw, 26px); }
+.eyebrow {
+  font-family: "Public Sans", Arial, sans-serif; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .22em; font-size: clamp(10px, 1.25vw, 14px); color: var(--gold); margin-bottom: clamp(10px, 1.6vw, 18px);
+}
+.card { padding: clamp(22px, 5vw, 56px) clamp(16px, 4.3vw, 46px); }
+p { font-size: clamp(17px, 2.15vw, 23px); line-height: 1.65; }
+p + p { margin-top: 1em; padding-top: 1em; }
+@media (max-width: 640px) { p { text-align: left; } }
+.gap { height: clamp(14px, 2.6vw, 28px); }
+.turn { padding: clamp(18px, 3vw, 34px) 0; gap: clamp(12px, 2.6vw, 28px); }
+.turn .ln { width: clamp(40px, 14vw, 150px); }
+.turn span { font-size: clamp(24px, 3.7vw, 40px); }
+footer { margin-top: clamp(36px, 6vw, 72px); }
+footer .orn { gap: clamp(12px, 3vw, 30px); max-width: 100%; }
+footer .orn i { width: clamp(36px, 12vw, 120px); }
+.touch-only { display: none; }
+@media (hover: none) { .touch-only { display: inline; } .mouse-only { display: none; } }
+
+.howto {
+  font-family: "Public Sans", Arial, sans-serif; font-size: clamp(14px, 1.5vw, 16px); color: var(--ink-muted);
+  text-align: center; margin: clamp(16px, 2.4vw, 26px) auto 0; max-width: 46em; line-height: 1.55;
+}
+.howto b { color: var(--navy); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 14px; justify-content: center; margin-top: 10px; }
+
+/* ---- linked phrases ---- */
+.vl {
+  cursor: pointer; border-radius: 4px;
+  text-decoration: underline dotted rgba(138,94,14,.6); text-decoration-thickness: 1.5px; text-underline-offset: .22em;
+  transition: background-color .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.vl.hot { background: rgba(226,177,60,.24); text-decoration-color: var(--bronze); }
+.vl.on { background: rgba(226,177,60,.38); text-decoration: underline solid var(--bronze); }
+.vl:focus-visible { outline: 2px solid var(--bronze); outline-offset: 2px; }
+.red .vl, .vl .red { color: inherit; }
+
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 3px 10px;
+  font-family: "Public Sans", Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+}
+.chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.chip.states { background: #E6EEDF; color: #3D6B2E; }
+.chip.supports { background: #F6ECD3; color: #8A5E0E; }
+.chip.spec { background: #ECE6F1; color: #66457F; }
+
+/* ---- hover card (mouse only) ---- */
+#tip {
+  position: absolute; z-index: 30; max-width: 320px; pointer-events: none;
+  background: var(--navy); color: var(--cream); border-radius: 12px; padding: 12px 14px;
+  font-family: "Public Sans", Arial, sans-serif; font-size: 14px; line-height: 1.45;
+  box-shadow: 0 18px 40px -18px rgba(19,33,60,.6); opacity: 0; transform: translateY(4px);
+  transition: opacity .12s ease, transform .12s ease;
+}
+#tip.show { opacity: 1; transform: none; }
+#tip .refs { font-family: "Libre Baskerville", Georgia, serif; font-size: 15px; color: var(--gold); margin: 6px 0 4px; }
+#tip .hint { color: var(--mist); font-size: 12.5px; }
+#tip .chip { font-size: 10.5px; padding: 2px 8px; }
+
+/* ---- drawer ---- */
+#scrim { position: fixed; inset: 0; background: rgba(19,33,60,.28); opacity: 0; pointer-events: none; transition: opacity .2s ease; z-index: 40; }
+#scrim.show { opacity: 1; pointer-events: auto; }
+#drawer {
+  position: fixed; z-index: 50; top: 0; right: 0; height: 100%; width: min(460px, 92vw);
+  background: var(--paper); color: var(--navy); box-shadow: -24px 0 60px -30px rgba(19,33,60,.5);
+  transform: translateX(105%); transition: transform .26s cubic-bezier(.2,.8,.2,1);
+  display: flex; flex-direction: column; border-left: 1px solid var(--line);
+}
+#drawer.open { transform: none; }
+.dhead { display: flex; align-items: center; gap: 8px; padding: 14px 16px; border-bottom: 1px solid var(--line); background: var(--cream); }
+.dhead .sp { flex: 1; }
+.dhead button {
+  font: 600 14px "Public Sans", Arial, sans-serif; color: var(--navy); background: var(--paper);
+  border: 1px solid var(--line); border-radius: 10px; min-width: 44px; min-height: 40px; padding: 0 12px; cursor: pointer;
+}
+.dhead button:hover { border-color: var(--bronze); }
+.dhead .count { font: 600 13px "Public Sans", Arial, sans-serif; color: var(--ink-muted); }
+.dbody { overflow-y: auto; padding: 20px 22px 32px; -webkit-overflow-scrolling: touch; }
+.dbody .phrase { font-size: 19px; line-height: 1.5; font-style: italic; margin: 12px 0 6px; }
+.dbody .tiernote { font: 13px/1.5 "Public Sans", Arial, sans-serif; color: var(--ink-muted); }
+.dbody h3 {
+  font: 700 12px "Public Sans", Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--bronze);
+  margin: 22px 0 8px; padding-top: 16px; border-top: 1px solid var(--line);
+}
+.dbody .para { font-size: 16.5px; line-height: 1.65; }
+.verse { margin: 0 0 14px; }
+.verse .r { font: 700 13px "Public Sans", Arial, sans-serif; color: var(--navy); letter-spacing: .02em; }
+.verse blockquote { margin: 4px 0 0; padding-left: 12px; border-left: 2px solid var(--gold); font-size: 15.5px; line-height: 1.6; color: #2B3446; }
+@media (max-width: 760px) {
+  #drawer {
+    top: auto; bottom: 0; width: 100%; height: min(78vh, 78dvh); border-left: 0; border-top: 1px solid var(--line);
+    border-radius: 18px 18px 0 0; transform: translateY(105%); box-shadow: 0 -24px 60px -30px rgba(19,33,60,.5);
+  }
+  .dhead { border-radius: 18px 18px 0 0; }
+  .dhead::before { content: ""; position: absolute; top: 6px; left: 50%; width: 40px; height: 4px; margin-left: -20px; border-radius: 2px; background: var(--line); }
+}
+@media (prefers-reduced-motion: reduce) { #drawer, #tip, #scrim { transition: none; } }
+.credit { font: 12.5px/1.6 "Public Sans", Arial, sans-serif; color: var(--ink-muted); text-align: center; margin-top: 22px; max-width: 52em; margin-left: auto; margin-right: auto; }
+</style>
+</head>
+<body>
+
+  <div class="shell dark">
+    <header class="hero">
+      <div class="eyebrow">Proposed Resolution</div>
+      <h1>Resolution Recognizing<br><span class="jn">Jesus of Nazareth</span><br><span class="br">as the</span> Exemplar <span class="br">of the</span><br>Philosophy We&nbsp;Call&nbsp;Libertarian</h1>
+      
+    </header>
+  </div>
+
+
+  
+<p class="howto"><b>Every underlined phrase has a verse behind it.</b> <span class="mouse-only">Hover to preview, click to read the passages.</span><span class="touch-only">Tap one to read the passages.</span></p>
+<div class="legend"><span class="chip states">Says it</span><span class="chip supports">Backs it</span><span class="chip spec">Our reading</span></div>
+<div class="gap"></div>
+<div class="shell"><section class="card">
+    <p><span class="kw">Whereas,</span>the Libertarian philosophy holds that people have <span class="vl" tabindex="0" role="button" data-c="W1a" data-first="1">unalienable Rights</span> and that among these is <span class="vl" tabindex="0" role="button" data-c="W1b" data-first="1">to live as they choose</span>, <em><span class="vl" tabindex="0" role="button" data-c="W1c" data-first="1">provided they do not initiate force or fraud against others</span></em>;&nbsp;and</p>
+    <p><span class="kw">Whereas,</span>Jesus taught <span class="vl" tabindex="0" role="button" data-c="W2a" data-first="1">forgiveness of others’ faults</span>, <span class="vl" tabindex="0" role="button" data-c="W2b" data-first="1">goodwill toward neighbors</span>, <span class="vl" tabindex="0" role="button" data-c="W2c" data-first="1">care for the poor and marginalized</span>, and <span class="vl" tabindex="0" role="button" data-c="W2d" data-first="1">the renunciation of revenge</span>; and <span class="vl" tabindex="0" role="button" data-c="W2e" data-first="1">praised those who reconciled with their adversaries</span> and <span class="vl" tabindex="0" role="button" data-c="W2f" data-first="1">instructed his followers to give grace and show mercy to their enemies rather than retaliate</span>;&nbsp;and</p>
+    <p><span class="kw">Whereas,</span>his ministry <span class="vl" tabindex="0" role="button" data-c="W3a" data-first="1">relied on persuasion</span> and <span class="vl" tabindex="0" role="button" data-c="W3b" data-first="1">sincere devotion</span> <span class="vl" tabindex="0" role="button" data-c="W3a">rather than executive mandate or compulsion by threat</span>; and he stressed <span class="vl" tabindex="0" role="button" data-c="W3c" data-first="1">the intrinsic worth</span>, <span class="vl" tabindex="0" role="button" data-c="W3d" data-first="1">dignity, and responsibility of every human being</span>, <span class="vl" tabindex="0" role="button" data-c="W3e" data-first="1">challenged abuses of earthly authority</span>, <span class="vl" tabindex="0" role="button" data-c="W3f" data-first="1">kept company with those shunned by established institutions</span>, and maintained that <span class="vl" tabindex="0" role="button" data-c="W3g" data-first="1">service should spring from compassion, not domination</span>;&nbsp;and</p>
+    <p><span class="kw">Whereas,</span>our commitment to <span style="white-space:nowrap"><span class="vl" tabindex="0" role="button" data-c="W4a" data-first="1">non-aggression</span>,</span> <span class="vl" tabindex="0" role="button" data-c="W4b" data-first="1">voluntary association</span>, <span class="vl" tabindex="0" role="button" data-c="W4c" data-first="1">mutual aid</span>, and <span class="vl" tabindex="0" role="button" data-c="W4d" data-first="1">social cooperation</span> is aligned with these precepts, and we encourage our members to <span class="vl" tabindex="0" role="button" data-c="W4e" data-first="1">seek reform through reasoned argument</span>, and hold that <span class="vl" tabindex="0" role="button" data-c="W4f" data-first="1">no office however high</span> <span class="vl" tabindex="0" role="button" data-c="W4g" data-first="1">nor strength of arms</span> <span class="vl" tabindex="0" role="button" data-c="W4f">confers a claim on our obedience</span>, <span class="vl" tabindex="0" role="button" data-c="W4h" data-first="1">nor is our allegiance owed to any who think themselves entitled to it</span>, for both are <span class="vl" tabindex="0" role="button" data-c="W4i" data-first="1">ours to give by consent alone</span>, and <span class="vl" tabindex="0" role="button" data-c="W4j" data-first="1">only when justified in the truth</span>;</p>
+  </section></div>
+
+  <div class="gap"></div>
+
+  <div class="turn"><i class="ln"></i><span>Therefore</span><i class="ln"></i></div>
+
+  <div class="gap"></div>
+
+  <div class="shell"><section class="card resolved">
+    <p><span class="kw"><b>I.</b>Be It Resolved,</span>that we recognize Jesus of Nazareth, <span class="vl" tabindex="0" role="button" data-c="R1a" data-first="1">who is called the Christ and the Messiah</span> — <span class="vl" tabindex="0" role="button" data-c="R1b" data-first="1">both meaning “Anointed,” which is to say, “Appointed”</span> — as <span class="vl" tabindex="0" role="button" data-c="R1c" data-first="1">history’s foremost embodiment of the principle of peace</span> and <span class="vl" tabindex="0" role="button" data-c="R1d" data-first="1">champion of all peoples</span>, who, <span class="vl" tabindex="0" role="button" data-c="R1e" data-first="1">though offered the kingdoms of the world</span>, <em><span class="vl" tabindex="0" role="button" data-c="R1f" data-first="1">refused to rule by the sword</span></em>, <span class="vl" tabindex="0" role="button" data-c="R1g" data-first="1">proclaiming Liberty from captivity and Freedom from oppression</span>, who <span class="vl" tabindex="0" role="button" data-c="R1h" data-first="1">by his words and deeds disarmed the political powers of his age, and made a public spectacle</span> <em>of them</em> <span class="vl" tabindex="0" role="button" data-c="R1i" data-first="1">by their treatment of him</span>;&nbsp;and</p>
+    <p><span class="kw"><b>II.</b>Be It Further Resolved,</span>that neither empires nor states nor any organization nor anyone at all should <em><span class="vl" tabindex="0" role="button" data-c="R2a" data-first="1">compel belief</span></em>, and that <span class="vl" tabindex="0" role="button" data-c="R2b" data-first="1">genuine faith and moral conscience</span> can only develop and flourish when each person is granted <span class="vl" tabindex="0" role="button" data-c="R2c" data-first="1">the independence to worship as they wish</span>, <span class="vl" tabindex="0" role="button" data-c="R2d" data-first="1">to change their convictions</span>, <span class="vl" tabindex="0" role="button" data-c="R2e" data-first="1">to advocate them openly</span>, <span class="vl" tabindex="0" role="button" data-c="R2f" data-first="1">or to forgo religion altogether</span>, <span class="vl" tabindex="0" role="button" data-c="R2g" data-first="1">without governmental coercion or persecution</span>, and that <span class="vl" tabindex="0" role="button" data-c="R2h" data-first="1">adherents of every creed</span>, <em>and of none</em>, <span class="vl" tabindex="0" role="button" data-c="R2h">deserve equal standing before the Law</span>;&nbsp;and</p>
+    <p><span class="kw"><b>III.</b>Be It Finally Resolved,</span>that in <span class="vl" tabindex="0" role="button" data-c="R3a" data-first="1">times too often shaped by conquest and war, and by the consequences of tyranny, among them famine and death</span>, our posterity <span class="vl" tabindex="0" role="button" data-c="R3b" data-first="1">endures in and through the remembrance of this Jesus</span>, <span class="red"><span class="vl" tabindex="0" role="button" data-c="R3c" data-first="1">whose life and sacrifice</span></span> <span class="vl" tabindex="0" role="button" data-c="R3d" data-first="1">were an inspiration to the nations</span>, whom generations since have <span class="vl" tabindex="0" role="button" data-c="R3e" data-first="1">paid homage to as The Almighty incarnate</span>, and whom we honor as <span class="vl" tabindex="0" role="button" data-c="R3f" data-first="1">the supreme defender of individual sovereignty</span> and as <span class="vl" tabindex="0" role="button" data-c="R3g" data-first="1">the cornerstone</span> of <span class="vl" tabindex="0" role="button" data-c="R3h" data-first="1">the philosophy we call Libertarian</span>.</p>
+  </section></div>
+
+  <footer>
+    <div class="orn"><i></i><svg class="side" viewBox="0 0 30 42" aria-hidden="true"><g fill="#8A5E0E"><rect x="12" y="0" width="6" height="42"/><rect x="3" y="10" width="24" height="6"/></g></svg><svg class="mid" viewBox="0 0 44 60" aria-hidden="true"><g fill="#E2B13C"><rect x="18" y="0" width="8" height="60"/><rect x="4" y="14" width="36" height="8"/></g></svg><svg class="side" viewBox="0 0 30 42" aria-hidden="true"><g fill="#8A5E0E"><rect x="12" y="0" width="6" height="42"/><rect x="3" y="10" width="24" height="6"/></g></svg><i></i></div>
+  </footer>
+
+<p class="credit">A proposed resolution, not yet adopted by any convention. Scripture quotations are from the King James Version (public domain). Each &ldquo;In our words&rdquo; summary is our own paraphrase.</p>
+
+<div id="tip" role="tooltip"></div>
+<div id="scrim"></div>
+<aside id="drawer" aria-hidden="true" aria-labelledby="dtitle" role="dialog">
+  <div class="dhead">
+    <button id="prev" aria-label="Previous phrase">&larr;</button>
+    <button id="next" aria-label="Next phrase">&rarr;</button>
+    <span class="count" id="count"></span>
+    <span class="sp"></span>
+    <button id="close" aria-label="Close">Close</button>
+  </div>
+  <div class="dbody" id="dbody"></div>
+</aside>
+
+<script>
+const LINKS = {"W1a": {"phrase": "unalienable Rights", "tier": "supports", "para": "Every person is made in God's likeness, man and woman alike. Worth and standing come from that making, not from any ruler's grant.", "verses": [{"ref": "Genesis 1:27", "kjv": "So God created man in his own image, in the image of God created he him; male and female created he them."}]}, "W1b": {"phrase": "to live as they choose", "tier": "supports", "para": "Moses lays life and death before the people and tells them the choice is theirs. Paul urges those Christ has freed to hold their ground and not take up a yoke of slavery again.", "verses": [{"ref": "Deuteronomy 30:19", "kjv": "I call heaven and earth to record this day against you, that I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live:"}, {"ref": "Galatians 5:1", "kjv": "Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage."}]}, "W1c": {"phrase": "provided they do not initiate force or fraud against others", "tier": "states", "para": "Soldiers ask John the Baptist how to live rightly. He tells them to stop extorting people by force, stop bringing false charges, and be satisfied with their pay. The Law forbids cheating or robbing a neighbour, and Paul sums up the Law as love that does no harm to a neighbour.", "verses": [{"ref": "Luke 3:14", "kjv": "And the soldiers likewise demanded of him, saying, And what shall we do? And he said unto them, Do violence to no man, neither accuse any falsely; and be content with your wages."}, {"ref": "Leviticus 19:13", "kjv": "Thou shalt not defraud thy neighbour, neither rob him: the wages of him that is hired shall not abide with thee all night until the morning."}, {"ref": "Romans 13:10", "kjv": "Love worketh no ill to his neighbour: therefore love is the fulfilling of the law."}]}, "W2a": {"phrase": "forgiveness of others' faults", "tier": "states", "para": "Jesus ties God's forgiveness to our willingness to forgive others. Asked whether seven times is enough, he answers: seventy times seven, which is to say, without keeping count.", "verses": [{"ref": "Matthew 6:14", "kjv": "For if ye forgive men their trespasses, your heavenly Father will also forgive you:"}, {"ref": "Matthew 18:21", "kjv": "Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times?"}, {"ref": "Matthew 18:22", "kjv": "Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven."}]}, "W2b": {"phrase": "goodwill toward neighbors", "tier": "supports", "para": "The second great command is to love your neighbour as you love yourself. At his birth, the angels announce peace on earth and God's favour toward people.", "verses": [{"ref": "Matthew 22:39", "kjv": "And the second is like unto it, Thou shalt love thy neighbour as thyself."}, {"ref": "Luke 2:14", "kjv": "Glory to God in the highest, and on earth peace, good will toward men."}]}, "W2c": {"phrase": "care for the poor and marginalized", "tier": "states", "para": "Jesus says that whoever fed the hungry, gave drink to the thirsty, took in the stranger, clothed the naked and visited the sick and imprisoned did it to him. When you hold a feast, he says, invite those who cannot repay you.", "verses": [{"ref": "Matthew 25:35", "kjv": "For I was an hungred, and ye gave me meat: I was thirsty, and ye gave me drink: I was a stranger, and ye took me in:"}, {"ref": "Matthew 25:36", "kjv": "Naked, and ye clothed me: I was sick, and ye visited me: I was in prison, and ye came unto me."}, {"ref": "Luke 14:13", "kjv": "But when thou makest a feast, call the poor, the maimed, the lame, the blind:"}]}, "W2d": {"phrase": "the renunciation of revenge", "tier": "states", "para": "The old rule allowed matching injury for injury. Jesus sets it aside: do not strike back, and offer the other cheek. Paul adds: do not take revenge; leave judgment to God.", "verses": [{"ref": "Matthew 5:38", "kjv": "Ye have heard that it hath been said, An eye for an eye, and a tooth for a tooth:"}, {"ref": "Matthew 5:39", "kjv": "But I say unto you, That ye resist not evil: but whosoever shall smite thee on thy right cheek, turn to him the other also."}, {"ref": "Romans 12:19", "kjv": "Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord."}]}, "W2e": {"phrase": "praised those who reconciled with their adversaries", "tier": "states", "para": "Jesus calls the peacemakers blessed and names them God's children. Before you bring an offering, he says, go and make peace with the one you have wronged, and settle with your opponent quickly, before it reaches the court.", "verses": [{"ref": "Matthew 5:9", "kjv": "Blessed are the peacemakers: for they shall be called the children of God."}, {"ref": "Matthew 5:24", "kjv": "Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift."}, {"ref": "Matthew 5:25", "kjv": "Agree with thine adversary quickly, whiles thou art in the way with him; lest at any time the adversary deliver thee to the judge, and the judge deliver thee to the officer, and thou be cast into prison."}]}, "W2f": {"phrase": "give grace and show mercy to their enemies rather than retaliate", "tier": "states", "para": "Love your enemies, bless those who curse you, do good to those who hate you, and pray for those who mistreat you. Lend without expecting anything back, and be merciful as your Father is merciful.", "verses": [{"ref": "Matthew 5:44", "kjv": "But I say unto you, Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you;"}, {"ref": "Luke 6:35", "kjv": "But love ye your enemies, and do good, and lend, hoping for nothing again; and your reward shall be great, and ye shall be the children of the Highest: for he is kind unto the unthankful and to the evil."}, {"ref": "Luke 6:36", "kjv": "Be ye therefore merciful, as your Father also is merciful."}]}, "W3a": {"phrase": "relied on persuasion ... rather than executive mandate or compulsion by threat", "tier": "supports", "para": "When many followers turned away, Jesus did not stop them; he asked the twelve whether they meant to leave too. Over Jerusalem he grieves that he longed to gather its people as a hen gathers her chicks, and they would not have it.", "verses": [{"ref": "John 6:66", "kjv": "From that time many of his disciples went back, and walked no more with him."}, {"ref": "John 6:67", "kjv": "Then said Jesus unto the twelve, Will ye also go away?"}, {"ref": "Matthew 23:37", "kjv": "O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee, how often would I have gathered thy children together, even as a hen gathereth her chickens under her wings, and ye would not!"}]}, "W3b": {"phrase": "sincere devotion", "tier": "states", "para": "The worship God seeks is worship in spirit and in truth: inward and honest, not tied to a place or compelled by a rule.", "verses": [{"ref": "John 4:23", "kjv": "But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him."}, {"ref": "John 4:24", "kjv": "God is a Spirit: and they that worship him must worship him in spirit and in truth."}]}, "W3c": {"phrase": "the intrinsic worth ... of every human being", "tier": "states", "para": "Two sparrows sell for a penny, yet not one falls without the Father knowing. Do not be afraid, Jesus says; you are worth more than many sparrows.", "verses": [{"ref": "Matthew 10:29", "kjv": "Are not two sparrows sold for a farthing? and one of them shall not fall on the ground without your Father."}, {"ref": "Matthew 10:31", "kjv": "Fear ye not therefore, ye are of more value than many sparrows."}]}, "W3d": {"phrase": "dignity, and responsibility", "tier": "supports", "para": "Each of us will answer to God for ourselves, and each must carry our own load.", "verses": [{"ref": "Romans 14:12", "kjv": "So then every one of us shall give account of himself to God."}, {"ref": "Galatians 6:5", "kjv": "For every man shall bear his own burden."}]}, "W3e": {"phrase": "challenged abuses of earthly authority", "tier": "states", "para": "Jesus faults the religious authorities for loading heavy burdens on others that they will not lift a finger to move. Warned that Herod wants him dead, he calls the king a fox and goes on with his work.", "verses": [{"ref": "Matthew 23:4", "kjv": "For they bind heavy burdens and grievous to be borne, and lay them on men’s shoulders; but they themselves will not move them with one of their fingers."}, {"ref": "Luke 13:32", "kjv": "And he said unto them, Go ye, and tell that fox, Behold, I cast out devils, and I do cures to day and to morrow, and the third day I shall be perfected."}]}, "W3f": {"phrase": "kept company with those shunned by established institutions", "tier": "states", "para": "Tax collectors and outcasts gathered to hear him, and the respectable complained that he welcomed them and ate with them. He answers that it is the sick, not the healthy, who need a doctor.", "verses": [{"ref": "Luke 15:1", "kjv": "Then drew near unto him all the publicans and sinners for to hear him."}, {"ref": "Luke 15:2", "kjv": "And the Pharisees and scribes murmured, saying, This man receiveth sinners, and eateth with them."}, {"ref": "Mark 2:16", "kjv": "And when the scribes and Pharisees saw him eat with publicans and sinners, they said unto his disciples, How is it that he eateth and drinketh with publicans and sinners?"}, {"ref": "Mark 2:17", "kjv": "When Jesus heard it, he saith unto them, They that are whole have no need of the physician, but they that are sick: I came not to call the righteous, but sinners to repentance."}]}, "W3g": {"phrase": "service should spring from compassion, not domination", "tier": "states", "para": "Jesus contrasts the rulers of the nations, who lord it over their subjects, with his followers: among you it must not be so. Whoever would be great must serve, for he came to serve and to give his life, not to be served.", "verses": [{"ref": "Mark 10:42", "kjv": "But Jesus called them to him, and saith unto them, Ye know that they which are accounted to rule over the Gentiles exercise lordship over them; and their great ones exercise authority upon them."}, {"ref": "Mark 10:43", "kjv": "But so shall it not be among you: but whosoever will be great among you, shall be your minister:"}, {"ref": "Mark 10:44", "kjv": "And whosoever of you will be the chiefest, shall be servant of all."}, {"ref": "Mark 10:45", "kjv": "For even the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many."}]}, "W4a": {"phrase": "non-aggression", "tier": "supports", "para": "Treat others the way you would want them to treat you; this, Jesus says, sums up the Law and the Prophets. Paul puts it negatively: love does no harm to a neighbour. (The Golden Rule asks more than non-aggression does; non-aggression is its floor.)", "verses": [{"ref": "Matthew 7:12", "kjv": "Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets."}, {"ref": "Romans 13:10", "kjv": "Love worketh no ill to his neighbour: therefore love is the fulfilling of the law."}]}, "W4b": {"phrase": "voluntary association", "tier": "states", "para": "Peter tells Ananias the land was his to keep and the money his to use as he chose; the sin was lying, not withholding. Paul says each should give as he decides in his heart, not reluctantly or under pressure.", "verses": [{"ref": "Acts 5:4", "kjv": "Whiles it remained, was it not thine own? and after it was sold, was it not in thine own power? why hast thou conceived this thing in thine heart? thou hast not lied unto men, but unto God."}, {"ref": "2 Corinthians 9:7", "kjv": "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver."}]}, "W4c": {"phrase": "mutual aid", "tier": "states", "para": "Carry one another's burdens. The first believers were of one heart; those with property sold it of their own accord and shared, so no one among them went without.", "verses": [{"ref": "Galatians 6:2", "kjv": "Bear ye one another’s burdens, and so fulfil the law of Christ."}, {"ref": "Acts 4:32", "kjv": "And the multitude of them that believed were of one heart and of one soul: neither said any of them that ought of the things which he possessed was his own; but they had all things common."}, {"ref": "Acts 4:34", "kjv": "Neither was there any among them that lacked: for as many as were possessors of lands or houses sold them, and brought the prices of the things that were sold,"}, {"ref": "Acts 4:35", "kjv": "And laid them down at the apostles’ feet: and distribution was made unto every man according as he had need."}]}, "W4d": {"phrase": "social cooperation", "tier": "supports", "para": "One body has many parts with different work. So believers, though many, form one body, each belonging to all the others.", "verses": [{"ref": "Romans 12:4", "kjv": "For as we have many members in one body, and all members have not the same office:"}, {"ref": "Romans 12:5", "kjv": "So we, being many, are one body in Christ, and every one members one of another."}]}, "W4e": {"phrase": "seek reform through reasoned argument", "tier": "states", "para": "Through Isaiah, God invites the people to come and reason it out together. Paul's habit was to go to the synagogue and argue from the scriptures, sabbath after sabbath.", "verses": [{"ref": "Isaiah 1:18", "kjv": "Come now, and let us reason together, saith the Lord: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool."}, {"ref": "Acts 17:2", "kjv": "And Paul, as his manner was, went in unto them, and three sabbath days reasoned with them out of the scriptures,"}]}, "W4f": {"phrase": "no office however high ... confers a claim on our obedience", "tier": "states", "para": "Ordered by the high council to stop preaching, Peter and the apostles answer that they must obey God rather than human authority.", "verses": [{"ref": "Acts 5:29", "kjv": "Then Peter and the other apostles answered and said, We ought to obey God rather than men."}]}, "W4g": {"phrase": "nor strength of arms", "tier": "supports", "para": "Some put their trust in chariots and horses; we trust in the name of the Lord. It will be done not by might, not by power, but by God's spirit.", "verses": [{"ref": "Psalm 20:7", "kjv": "Some trust in chariots, and some in horses: but we will remember the name of the Lord our God."}, {"ref": "Zechariah 4:6", "kjv": "Then he answered and spake unto me, saying, This is the word of the Lord unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the Lord of hosts."}]}, "W4h": {"phrase": "nor is our allegiance owed to any who think themselves entitled to it", "tier": "supports", "para": "When Israel demands a king, Samuel warns them what a king will do: take their sons for his chariots, take a tenth of their flocks, and make them his servants, and they will cry out over the king they chose.", "verses": [{"ref": "1 Samuel 8:11", "kjv": "And he said, This will be the manner of the king that shall reign over you: He will take your sons, and appoint them for himself, for his chariots, and to be his horsemen; and some shall run before his chariots."}, {"ref": "1 Samuel 8:17", "kjv": "He will take the tenth of your sheep: and ye shall be his servants."}, {"ref": "1 Samuel 8:18", "kjv": "And ye shall cry out in that day because of your king which ye shall have chosen you; and the Lord will not hear you in that day."}]}, "W4i": {"phrase": "ours to give by consent alone", "tier": "supports", "para": "Israel's elders came to David and made a covenant with him before they anointed him king. Joshua puts the choice to the people: decide today whom you will serve.", "verses": [{"ref": "2 Samuel 5:3", "kjv": "So all the elders of Israel came to the king to Hebron; and king David made a league with them in Hebron before the Lord: and they anointed David king over Israel."}, {"ref": "Joshua 24:15", "kjv": "And if it seem evil unto you to serve the Lord, choose you this day whom ye will serve; whether the gods which your fathers served that were on the other side of the flood, or the gods of the Amorites, in whose land ye dwell: but as for me and my house, we will serve the Lord."}]}, "W4j": {"phrase": "only when justified in the truth", "tier": "supports", "para": "Jesus says the truth will set people free. Before Pilate he says he came to bear witness to the truth, and that everyone on the side of truth hears him.", "verses": [{"ref": "John 8:32", "kjv": "And ye shall know the truth, and the truth shall make you free."}, {"ref": "John 18:37", "kjv": "Pilate therefore said unto him, Art thou a king then? Jesus answered, Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice."}]}, "R1a": {"phrase": "who is called the Christ and the Messiah", "tier": "states", "para": "Andrew tells his brother Simon they have found the Messiah, a name that in Greek is Christ. The Samaritan woman speaks of the coming Messiah, called the Christ.", "verses": [{"ref": "John 1:41", "kjv": "He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ."}, {"ref": "John 4:25", "kjv": "The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things."}]}, "R1b": {"phrase": "both meaning \"Anointed,\" ... \"Appointed\"", "tier": "states", "para": "In the Nazareth synagogue Jesus reads that the Spirit of the Lord has anointed him. Peter later tells how God anointed Jesus of Nazareth with the Spirit and with power. (\"Appointed\" is the resolution's own gloss on \"anointed.\")", "verses": [{"ref": "Luke 4:18", "kjv": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,"}, {"ref": "Acts 10:38", "kjv": "How God anointed Jesus of Nazareth with the Holy Ghost and with power: who went about doing good, and healing all that were oppressed of the devil; for God was with him."}]}, "R1c": {"phrase": "foremost embodiment of the principle of peace", "tier": "supports", "para": "Isaiah foretells a child who will be called, among other names, Prince of Peace. Jesus leaves his followers his own peace, unlike the peace the world gives.", "verses": [{"ref": "Isaiah 9:6", "kjv": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace."}, {"ref": "John 14:27", "kjv": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."}]}, "R1d": {"phrase": "champion of all peoples", "tier": "supports", "para": "The angel brings news of great joy meant for all people. In Christ, Paul writes, there is neither Jew nor Greek, slave nor free, male nor female.", "verses": [{"ref": "Luke 2:10", "kjv": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people."}, {"ref": "Galatians 3:28", "kjv": "There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus."}]}, "R1e": {"phrase": "though offered the kingdoms of the world", "tier": "states", "para": "The devil shows Jesus all the kingdoms of the world in their splendour and offers them in exchange for worship. Jesus refuses: worship and serve God alone.", "verses": [{"ref": "Matthew 4:8", "kjv": "Again, the devil taketh him up into an exceeding high mountain, and sheweth him all the kingdoms of the world, and the glory of them;"}, {"ref": "Matthew 4:9", "kjv": "And saith unto him, All these things will I give thee, if thou wilt fall down and worship me."}, {"ref": "Matthew 4:10", "kjv": "Then saith Jesus unto him, Get thee hence, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve."}]}, "R1f": {"phrase": "refused to rule by the sword", "tier": "states", "para": "When a follower draws a sword at his arrest, Jesus tells him to put it away, for those who take up the sword will die by it. He tells Pilate his kingdom is not of this world, or his servants would be fighting. When a crowd meant to seize him and make him king by force, he slipped away alone.", "verses": [{"ref": "Matthew 26:52", "kjv": "Then said Jesus unto him, Put up again thy sword into his place: for all they that take the sword shall perish with the sword."}, {"ref": "John 18:36", "kjv": "Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence."}, {"ref": "John 6:15", "kjv": "When Jesus therefore perceived that they would come and take him by force, to make him a king, he departed again into a mountain himself alone."}]}, "R1g": {"phrase": "proclaiming Liberty from captivity and Freedom from oppression", "tier": "states", "para": "Reading from Isaiah, Jesus announces his work: good news to the poor, release for captives, sight for the blind, freedom for the crushed.", "verses": [{"ref": "Luke 4:18", "kjv": "The Spirit of the Lord is upon me, because he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised,"}, {"ref": "Isaiah 61:1", "kjv": "The Spirit of the Lord God is upon me; because the Lord hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;"}]}, "R1h": {"phrase": "by his words and deeds disarmed the political powers of his age, and made a public spectacle of them", "tier": "states", "para": "Paul writes that on the cross Christ stripped the rulers and authorities of their power and exposed them to public view, triumphing over them.", "verses": [{"ref": "Colossians 2:15", "kjv": "And having spoiled principalities and powers, he made a shew of them openly, triumphing over them in it."}]}, "R1i": {"phrase": "by their treatment of him", "tier": "supports", "para": "Paul says the rulers of this age did not understand; had they understood, they would not have crucified the Lord of glory.", "verses": [{"ref": "1 Corinthians 2:8", "kjv": "Which none of the princes of this world knew: for had they known it, they would not have crucified the Lord of glory."}]}, "R2a": {"phrase": "no one should compel belief", "tier": "states", "para": "Paul tells the Corinthians he does not rule over their faith; they stand by their own faith. On disputed matters, he says, let each be fully convinced in their own mind.", "verses": [{"ref": "2 Corinthians 1:24", "kjv": "Not for that we have dominion over your faith, but are helpers of your joy: for by faith ye stand."}, {"ref": "Romans 14:5", "kjv": "One man esteemeth one day above another: another esteemeth every day alike. Let every man be fully persuaded in his own mind."}]}, "R2b": {"phrase": "genuine faith and moral conscience", "tier": "supports", "para": "Paul says the Law's demands are written on the heart, with conscience bearing witness. Whatever is not done from faith, he adds, is sin, so faith cannot be done on someone else's orders.", "verses": [{"ref": "Romans 2:15", "kjv": "Which shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another;)"}, {"ref": "Romans 14:23", "kjv": "And he that doubteth is damned if he eat, because he eateth not of faith: for whatsoever is not of faith is sin."}]}, "R2c": {"phrase": "the independence to worship as they wish", "tier": "supports", "para": "Three young men tell King Nebuchadnezzar that their God can save them from the furnace, but even if he does not, they will not serve the king's gods or bow to his statue.", "verses": [{"ref": "Daniel 3:17", "kjv": "If it be so, our God whom we serve is able to deliver us from the burning fiery furnace, and he will deliver us out of thine hand, O king."}, {"ref": "Daniel 3:18", "kjv": "But if not, be it known unto thee, O king, that we will not serve thy gods, nor worship the golden image which thou hast set up."}]}, "R2d": {"phrase": "to change their convictions", "tier": "supports", "para": "Paul recalls that he once thought it his duty to oppose the name of Jesus. Then he changed course and obeyed the vision he was given.", "verses": [{"ref": "Acts 26:9", "kjv": "I verily thought with myself, that I ought to do many things contrary to the name of Jesus of Nazareth."}, {"ref": "Acts 26:19", "kjv": "Whereupon, O king Agrippa, I was not disobedient unto the heavenly vision:"}]}, "R2e": {"phrase": "to advocate them openly", "tier": "states", "para": "Ordered to be silent, Peter and John reply that they cannot stop speaking about what they have seen and heard. Acts ends with Paul preaching openly, with no one stopping him.", "verses": [{"ref": "Acts 4:19", "kjv": "But Peter and John answered and said unto them, Whether it be right in the sight of God to hearken unto you more than unto God, judge ye."}, {"ref": "Acts 4:20", "kjv": "For we cannot but speak the things which we have seen and heard."}, {"ref": "Acts 28:31", "kjv": "Preaching the kingdom of God, and teaching those things which concern the Lord Jesus Christ, with all confidence, no man forbidding him."}]}, "R2f": {"phrase": "or to forgo religion altogether", "tier": "spec", "para": "A rich young man hears Jesus's answer and walks away; Jesus lets him go. When a village refuses Jesus, two disciples ask to call down fire on it, and he rebukes them. (This link is our reading; no verse speaks of having no religion.)", "verses": [{"ref": "Matthew 19:22", "kjv": "But when the young man heard that saying, he went away sorrowful: for he had great possessions."}, {"ref": "Luke 9:54", "kjv": "And when his disciples James and John saw this, they said, Lord, wilt thou that we command fire to come down from heaven, and consume them, even as Elias did?"}, {"ref": "Luke 9:55", "kjv": "But he turned, and rebuked them, and said, Ye know not what manner of spirit ye are of."}]}, "R2g": {"phrase": "without governmental coercion or persecution", "tier": "supports", "para": "Officials have King Darius forbid prayer to anyone but the king for thirty days. Daniel goes home and prays at his open window three times a day, as he always had.", "verses": [{"ref": "Daniel 6:7", "kjv": "All the presidents of the kingdom, the governors, and the princes, the counsellors, and the captains, have consulted together to establish a royal statute, and to make a firm decree, that whosoever shall ask a petition of any God or man for thirty days, save of thee, O king, he shall be cast into the den of lions."}, {"ref": "Daniel 6:10", "kjv": "Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber toward Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God, as he did aforetime."}]}, "R2h": {"phrase": "every creed, and of none, deserve equal standing before the Law", "tier": "states", "para": "The Law requires one standard for the foreigner and the native-born alike. Judges must not show favour, and must hear the small as fully as the great.", "verses": [{"ref": "Leviticus 24:22", "kjv": "Ye shall have one manner of law, as well for the stranger, as for one of your own country: for I am the Lord your God."}, {"ref": "Deuteronomy 1:17", "kjv": "Ye shall not respect persons in judgment; but ye shall hear the small as well as the great; ye shall not be afraid of the face of man; for the judgment is God’s: and the cause that is too hard for you, bring it unto me, and I will hear it."}]}, "R3a": {"phrase": "times too often shaped by conquest and war ... famine and death", "tier": "supports", "para": "Jesus warns of wars and rumours of wars, nation rising against nation, and famines. John sees a pale horse whose rider is Death, given power to kill by sword, hunger and disease.", "verses": [{"ref": "Matthew 24:6", "kjv": "And ye shall hear of wars and rumours of wars: see that ye be not troubled: for all these things must come to pass, but the end is not yet."}, {"ref": "Matthew 24:7", "kjv": "For nation shall rise against nation, and kingdom against kingdom: and there shall be famines, and pestilences, and earthquakes, in divers places."}, {"ref": "Revelation 6:8", "kjv": "And I looked, and behold a pale horse: and his name that sat on him was Death, and Hell followed with him. And power was given unto them over the fourth part of the earth, to kill with sword, and with hunger, and with death, and with the beasts of the earth."}]}, "R3b": {"phrase": "endures in and through the remembrance of this Jesus", "tier": "states", "para": "At the last supper Jesus breaks bread, gives it to his followers as his body given for them, and tells them to do this in remembrance of him.", "verses": [{"ref": "Luke 22:19", "kjv": "And he took bread, and gave thanks, and brake it, and gave unto them, saying, This is my body which is given for you: this do in remembrance of me."}, {"ref": "1 Corinthians 11:24", "kjv": "And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me."}]}, "R3c": {"phrase": "whose life and sacrifice", "tier": "states", "para": "No one has greater love than one who lays down his life for his friends. Christ appeared once to put away sin by offering himself.", "verses": [{"ref": "John 15:13", "kjv": "Greater love hath no man than this, that a man lay down his life for his friends."}, {"ref": "Hebrews 9:26", "kjv": "For then must he often have suffered since the foundation of the world: but now once in the end of the world hath he appeared to put away sin by the sacrifice of himself."}]}, "R3d": {"phrase": "an inspiration to the nations", "tier": "states", "para": "God says it is too small a task only to restore Israel; his servant will be a light to the nations. Simeon, holding the infant Jesus, calls him that light.", "verses": [{"ref": "Isaiah 49:6", "kjv": "And he said, It is a light thing that thou shouldest be my servant to raise up the tribes of Jacob, and to restore the preserved of Israel: I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth."}, {"ref": "Luke 2:32", "kjv": "A light to lighten the Gentiles, and the glory of thy people Israel."}]}, "R3e": {"phrase": "paid homage to as The Almighty incarnate", "tier": "states", "para": "The Word became flesh and lived among us. Thomas, seeing the risen Jesus, calls him \"my Lord and my God.\" Paul writes that every knee will bow at his name.", "verses": [{"ref": "John 1:14", "kjv": "And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth."}, {"ref": "John 20:28", "kjv": "And Thomas answered and said unto him, My Lord and my God."}, {"ref": "Philippians 2:10", "kjv": "That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth;"}, {"ref": "Philippians 2:11", "kjv": "And that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father."}]}, "R3f": {"phrase": "supreme defender of individual sovereignty", "tier": "spec", "para": "The good shepherd lays down his life for the sheep. Christ has set us free; stand firm in that freedom. (This title is the resolution's claim, not a phrase the texts use.)", "verses": [{"ref": "John 10:11", "kjv": "I am the good shepherd: the good shepherd giveth his life for the sheep."}, {"ref": "Galatians 5:1", "kjv": "Stand fast therefore in the liberty wherewith Christ hath made us free, and be not entangled again with the yoke of bondage."}]}, "R3g": {"phrase": "the cornerstone", "tier": "states", "para": "The stone the builders threw out has become the cornerstone. Jesus applies the psalm to himself, and Paul calls Christ Jesus the chief cornerstone of the household of God.", "verses": [{"ref": "Psalm 118:22", "kjv": "The stone which the builders refused is become the head stone of the corner."}, {"ref": "Matthew 21:42", "kjv": "Jesus saith unto them, Did ye never read in the scriptures, The stone which the builders rejected, the same is become the head of the corner: this is the Lord’s doing, and it is marvellous in our eyes?"}, {"ref": "Ephesians 2:20", "kjv": "And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone;"}]}, "R3h": {"phrase": "the philosophy we call Libertarian", "tier": "spec", "para": "Where the Spirit of the Lord is, there is freedom. You were called to freedom, Paul says, but not as a licence for selfishness; through love, serve one another. (Applying this to a political philosophy is our reading.)", "verses": [{"ref": "2 Corinthians 3:17", "kjv": "Now the Lord is that Spirit: and where the Spirit of the Lord is, there is liberty."}, {"ref": "Galatians 5:13", "kjv": "For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another."}]}};
+const TIERS = {"states": ["Says it", "The passage says this outright."], "supports": ["Backs it", "The passage supports the phrase without saying it in so many words."], "spec": ["Our reading", "An echo or inference: our interpretation, not the text's own claim."]};
+(() => {
+  const order = [];
+  document.querySelectorAll('.vl[data-first]').forEach(el => order.push(el.dataset.c));
+  const pieces = c => document.querySelectorAll('.vl[data-c="' + c + '"]');
+  const esc = s => s.replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+  const tip = document.getElementById('tip'), drawer = document.getElementById('drawer'), scrim = document.getElementById('scrim');
+  const dbody = document.getElementById('dbody'), count = document.getElementById('count');
+  const canHover = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const narrow = () => matchMedia('(max-width: 760px)').matches;
+  let current = null, lastFocus = null;
+
+  const refsLine = d => {
+    const byBook = [];
+    d.verses.forEach(v => byBook.push(v.ref));
+    return byBook.join('; ');
+  };
+  const phraseText = c => Array.from(pieces(c)).map(el => el.textContent.trim()).join(' … ');
+
+  function hot(c, on) { pieces(c).forEach(el => el.classList.toggle('hot', on)); }
+
+  function showTip(el) {
+    const c = el.dataset.c, d = LINKS[c], t = TIERS[d.tier];
+    tip.innerHTML = '<span class="chip ' + d.tier + '">' + t[0] + '</span><div class="refs">' + esc(refsLine(d)) + '</div><div class="hint">Click to read the passages</div>';
+    const r = el.getBoundingClientRect();
+    const rects = el.getClientRects(); const first = rects[0] || r;
+    tip.classList.add('show');
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    let x = first.left + window.scrollX; x = Math.min(Math.max(8, x), window.scrollX + document.documentElement.clientWidth - w - 8);
+    let y = first.top + window.scrollY - h - 10;
+    if (first.top - h - 10 < 0) y = r.bottom + window.scrollY + 10;
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  function hideTip() { tip.classList.remove('show'); }
+
+  function open(c, focusDrawer) {
+    if (current) pieces(current).forEach(el => el.classList.remove('on'));
+    current = c;
+    const d = LINKS[c], t = TIERS[d.tier], i = order.indexOf(c);
+    pieces(c).forEach(el => el.classList.add('on'));
+    count.textContent = (i + 1) + ' of ' + order.length;
+    let h = '<span class="chip ' + d.tier + '">' + t[0] + '</span>';
+    h += '<p class="phrase" id="dtitle">&ldquo;' + esc(phraseText(c)) + '&rdquo;</p>';
+    h += '<div class="tiernote">' + esc(t[1]) + '</div>';
+    h += '<h3>In our words</h3><div class="para">' + esc(d.para) + '</div>';
+    h += '<h3>The text &middot; King James Version</h3>';
+    d.verses.forEach(v => { h += '<div class="verse"><div class="r">' + esc(v.ref) + '</div><blockquote>' + esc(v.kjv) + '</blockquote></div>'; });
+    dbody.innerHTML = h; dbody.scrollTop = 0;
+    if (!drawer.classList.contains('open')) {
+      lastFocus = document.activeElement;
+      drawer.classList.add('open'); drawer.setAttribute('aria-hidden', 'false');
+      if (narrow()) scrim.classList.add('show');
+    }
+    if (focusDrawer) document.getElementById('close').focus({ preventScroll: true });
+    if (!narrow()) {
+      const el = pieces(c)[0]; const r = el.getBoundingClientRect();
+      if (r.top < 60 || r.bottom > innerHeight - 60) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    }
+  }
+  function close() {
+    if (current) pieces(current).forEach(el => el.classList.remove('on'));
+    current = null;
+    drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); scrim.classList.remove('show');
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+  function step(n) {
+    if (!current) return;
+    const i = (order.indexOf(current) + n + order.length) % order.length;
+    open(order[i], false);
+    if (narrow()) { const el = pieces(order[i])[0]; el.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+  }
+
+  document.querySelectorAll('.vl').forEach(el => {
+    const c = el.dataset.c;
+    el.setAttribute('aria-label', 'Scripture for: ' + el.textContent.trim());
+    if (canHover) {
+      el.addEventListener('mouseenter', () => { hot(c, true); showTip(el); });
+      el.addEventListener('mouseleave', () => { hot(c, false); hideTip(); });
+    }
+    el.addEventListener('click', () => { hideTip(); open(c, false); });
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(c, true); } });
+  });
+  document.getElementById('close').addEventListener('click', close);
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  scrim.addEventListener('click', close);
+  document.addEventListener('keydown', e => {
+    if (!current) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowRight' && !e.target.closest('.vl')) step(1);
+    else if (e.key === 'ArrowLeft' && !e.target.closest('.vl')) step(-1);
+  });
+})();
+</script>
+</body>
+</html>
